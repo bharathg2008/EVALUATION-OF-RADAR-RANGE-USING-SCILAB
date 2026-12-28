@@ -25,9 +25,11 @@ range at which a radar can detect a target.
 
 9. Verify the Result: Analyse the output and study the effect of different radar parameters on the maximum detection range.
 # TABULATION 
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/9a9630cc-38bc-4ccf-8c15-1d928136931a" />
 
 # MODEL GRAPH 
 
-# CALCULATION 
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/3bed8fc5-ce4e-4970-81fe-c75c6ebdb205" />
 
 # RESULT
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/9923081f-6c06-48be-b73f-426b9faf98e2" />
